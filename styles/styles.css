@@ -25,6 +25,16 @@ body-research {
 	font-family: 'Microsoft YaHei';
 	background-image: linear-gradient(to bottom, #98A2AB,#7c95a5);
 }
+body-publication {
+	/* make sure that footer is in the bottom */
+	margin: 0;
+	padding: 0;
+	min-height: 100vh;
+	display: flex;
+	flex-direction: column;
+	font-family: 'Microsoft YaHei';
+	background-image: linear-gradient(to bottom, #335386,#C8F0FB);
+}
 body-teaching {
 	/* make sure that footer is in the bottom */
 	margin: 0;
@@ -232,6 +242,7 @@ background h1 {
 	font-size: 8rem;
 }
 
+
 background-research {
 	position: relative;
 	text-align: center;
@@ -252,6 +263,34 @@ background-research {
 }
 
 background-research h1 {
+	flex: 1;
+	color:powderblue;
+	text-align: center;
+	/*font-style: italic;*/
+	font-size: 8rem;
+}
+
+
+background-publication {
+	position: relative;
+	text-align: center;
+	width: 100%;
+	height: 100%;
+	color: black;
+	height: 410px;
+	display: flex;
+	font-size: 2em;
+	align-items: center;
+	background-image: url(../images/Toulouse2.jpg);
+	background-position: center;
+	background-size: cover;
+	background-repeat: repeat-x;
+	object-fit: contain;
+	/*margin-left:-3.5em;
+  	margin-right:-3.5em;*/
+}
+
+background-publication h1 {
 	flex: 1;
 	color:powderblue;
 	text-align: center;
@@ -432,6 +471,58 @@ nav-research p {
 	flex: 0.3;
 	text-align: center;
 }
+
+/*nav-publication*/
+nav-publication {
+	position: relative;
+	width: 100%;
+	background-image: linear-gradient(to right, #213662,#3669BA);
+	color: black;
+	height: 60px;
+	display: flex;
+	font-size: 2em;
+	align-items: center;
+	/*margin-left:-3.5em;
+  	margin-right:-3.5em;*/
+}
+
+nav-publication a {
+	color: black;
+	display: flex;
+	text-decoration: none;
+	font-size: 2rem;
+}
+
+a:hover{
+    text-decoration: underline;
+  }
+
+nav-publication ul {
+	list-style-type: none;
+	flex:2;
+	display: flex;
+	text-align: center;
+}
+
+nav-publication ul li {
+	display: flex;
+	flex: 1;
+	text-align: center;
+	align-items: center;
+	padding-bottom: 0rem;
+}
+
+nav-publication h1 {
+	flex: 1;
+	text-align: center;
+}
+
+nav-publication p {
+	display: flex;
+	flex: 0.3;
+	text-align: center;
+}
+
 /* nav-teaching*/
 nav-teaching {
 	position: relative;
@@ -569,7 +660,7 @@ nav-teaching p {
 footer {
 	position: relative;
 	width: 100%;
-	background-image: linear-gradient(to bottom,#91A3BB, #91A3BB);
+	background-image: linear-gradient(to bottom,#96B9D9, #96B9D9);
 	color: black;
 	height: 60px;
 	display: flex;
@@ -582,6 +673,52 @@ footer {
 }
 
 footer h1{
+	flex: 1;
+	font-size: 1rem;
+	color:black;
+	align-items: center;
+	text-align: center;
+}
+
+footer-research{
+	position: relative;
+	width: 100%;
+	background-image: linear-gradient(to bottom,#7c95a5, #7c95a5);
+	color: black;
+	height: 60px;
+	display: flex;
+	font-size: 2rem;
+	align-items: center;
+	text-align: center;
+	margin-top: 4rem;
+	/*margin-left:-3.5em;
+  	margin-right:-3.5em;*/
+}
+
+footer-research h1{
+	flex: 1;
+	font-size: 1rem;
+	color:black;
+	align-items: center;
+	text-align: center;
+}
+
+footer-publication{
+	position: relative;
+	width: 100%;
+	background-image: linear-gradient(to bottom,#C8F0FB, #C8F0FB);
+	color: black;
+	height: 60px;
+	display: flex;
+	font-size: 2rem;
+	align-items: center;
+	text-align: center;
+	margin-top: 4rem;
+	/*margin-left:-3.5em;
+  	margin-right:-3.5em;*/
+}
+
+footer-publication h1{
 	flex: 1;
 	font-size: 1rem;
 	color:black;
@@ -635,6 +772,14 @@ main {
 }
 
 main-research {
+	padding: 1%;
+	/* width: 85vw; */
+	width: 85%;
+	margin: auto;
+	flex: 1; /* make sure that footer is in the bottom */
+}
+
+main-publication {
 	padding: 1%;
 	/* width: 85vw; */
 	width: 85%;
